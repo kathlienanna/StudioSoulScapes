@@ -11,9 +11,7 @@
   "copyright": "2026 kathleen bridoux",
   "credit": "Template by",
   "background": "",
-  "social": {
-   "github": "https://github.com/"
-  }
+  "social": {}
  },
  "columns": {
   "class": "col-{n} col-12-mobile",
